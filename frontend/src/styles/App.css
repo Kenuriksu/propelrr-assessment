@@ -1,0 +1,9 @@
+/* For medium to larger displays */
+@media (width >= 48rem /* 768px */) {
+  .tindog-slogan {
+    font-size: 39.06px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 41.25px; /* 105.607% */
+  }
+}

@@ -1,0 +1,158 @@
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 100%;
+  z-index: 200;
+  color: white;
+  transform: translateX(-50%);
+  transition:
+    top 180ms ease,
+    width 180ms ease,
+    color 180ms ease,
+    background-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.navbar--solid {
+  position: fixed;
+  z-index: 200;
+  top: 12px;
+  width: min(1120px, calc(100% - 24px));
+  color: var(--tindog-orange);
+  background: white;
+  border-radius: 999px;
+  box-shadow: 0 18px 45px rgb(34 21 14 / 14%);
+}
+
+.navbar a {
+  color: inherit;
+}
+
+.nav-list {
+  color: inherit;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar .nav-pill-button {
+  align-items: center;
+  justify-content: center;
+  color: #08060d;
+  background-color: white;
+  border-radius: 9999px;
+  text-wrap: nowrap;
+  text-decoration: none;
+}
+
+.navbar.navbar--solid .nav-pill-button,
+.navbar .mobile-nav .nav-pill-button {
+  color: white;
+  background-color: #ff6254;
+}
+
+.nav-menu-button,
+.nav-screen,
+.mobile-nav-close {
+  border: 0;
+  background: transparent;
+}
+
+.nav-menu-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-menu-button img {
+  width: 28px;
+  height: 28px;
+}
+
+.nav-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 101;
+  opacity: 0;
+  pointer-events: none;
+  background: rgb(8 6 13 / 42%);
+  transition: opacity 180ms ease;
+}
+
+.nav-screen.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.mobile-nav {
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 102;
+  display: flex;
+  flex-direction: column;
+  width: min(82vw, 320px);
+  height: 100svh;
+  color: #08060d;
+  text-align: left;
+  background: white;
+  box-shadow: -18px 0 42px rgb(34 21 14 / 18%);
+  transform: translateX(100%);
+  transition: transform 180ms ease;
+}
+
+.mobile-nav.is-open {
+  transform: translateX(0);
+}
+
+.mobile-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.mobile-nav a {
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.mobile-nav-close {
+  color: #6b6375;
+}
+
+.mobile-cta {
+  width: fit-content;
+  place-self: center;
+}
+
+.menu-open {
+  overflow: hidden;
+}
+
+@media (width >= 48rem) {
+  .nav-menu-button,
+  .nav-screen,
+  .mobile-nav {
+    display: none;
+  }
+}
+
+.tindog-logo {
+  width: 44.115px;
+  height: 41.909px;
+  flex-shrink: 0;
+}
+
+.tindog-slogan {
+  text-align: center;
+  font-family: Poppins;
+  font-weight: 600;
+}
+
+.tindog-slogan-mobile {
+  color: var(--tindog-orange);
+  text-align: center;
+  font-family: Poppins;
+  font-weight: 600;
+}

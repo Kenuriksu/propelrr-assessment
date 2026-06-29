@@ -1,0 +1,12 @@
+.partners > figure {
+    display: flex;
+    flex-shrink: 0;
+    justify-content: center;
+    align-items: center;
+    filter: grayscale(100);
+}
+
+.partners img {
+    max-height: 200px;
+    object-fit: contain;
+}
